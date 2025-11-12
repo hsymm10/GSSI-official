@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri - GSSI</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-users"></i>
+                <span>GSSI</span>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="tentang.html">Tentang</a></li>
+                <li><a href="galeri.html" class="active">Galeri</a></li>
+                <li><a href="kegiatan.html">Kegiatan</a></li>
+                <li><a href="struktur.html">Struktur</a></li>
+                <li><a href="index.html#sosmed" class="btn-contact">Sosial Media</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Galeri GSSI</h1>
+            <p>Dokumentasi kegiatan dan momen berharga kami</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <!-- Filter -->
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="photo">Foto</button>
+                <button class="filter-btn" data-filter="video">Video</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid-modern">
+                <div class="gallery-item-modern photo" data-category="photo">
+                    <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=600" alt="Bakti Sosial">
+                    <div class="gallery-overlay-modern">
+                        <div class="overlay-content">
+                            <i class="fas fa-search-plus"></i>
+                            <h4>Kegiatan Bakti Sosial</h4>
+                            <p>Program membantu masyarakat kurang mampu</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item-modern video" data-category="video">
+                    <video>
+                        <source src="video1.mp4" type="video/mp4">
+                    </video>
+                    <div class="gallery-overlay-modern">
+                        <div class="overlay-content">
+                            <i class="fas fa-play-circle"></i>
+                            <h4>Video Dokumentasi</h4>
+                            <p>Rekaman kegiatan organisasi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item-modern photo" data-category="photo">
+                    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600" alt="Seminar">
+                    <div class="gallery-overlay-modern">
+                        <div class="overlay-content">
+                            <i class="fas fa-search-plus"></i>
+                            <h4>Seminar Nasional</h4>
+                            <p>Seminar pengembangan kepemimpinan</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item-modern photo" data-category="photo">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600" alt="Workshop">
+                    <div class="gallery-overlay-modern">
+                        <div class="overlay-content">
+                            <i class="fas fa-search-plus"></i>
+                            <h4>Workshop Kepemimpinan</h4>
+                            <p>Pelatihan leadership skills</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item-modern photo" data-category="photo">
+                    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=600" alt="Training">
+                    <div class="gallery-overlay-modern">
+                        <div class="overlay-content">
+                            <i class="fas fa-search-plus"></i>
+                            <h4>Pelatihan Soft Skills</h4>
+                            <p>Training komunikasi dan teamwork</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item-modern video" data-category="video">
+                    <video>
+                        <source src="video2.mp4" type="video/mp4">
+                    </video>
+                    <div class="gallery-overlay-modern">
+                        <div class="overlay-content">
+                            <i class="fas fa-play-circle"></i>
+                            <h4>Video Kampanye</h4>
+                            <p>Kampanye program GSSI</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item-modern photo" data-category="photo">
+                    <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=600" alt="Festival">
+                    <div class="gallery-overlay-modern">
+                        <div class="overlay-content">
+                            <i class="fas fa-search-plus"></i>
+                            <h4>Festival Budaya</h4>
+                            <p>Pentas seni dan budaya Indonesia</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item-modern photo" data-category="photo">
+                    <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=600" alt="Donor">
+                    <div class="gallery-overlay-modern">
+                        <div class="overlay-content">
+                            <i class="fas fa-search-plus"></i>
+                            <h4>Donor Darah</h4>
+                            <p>Kegiatan sosial donor darah</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item-modern photo" data-category="photo">
+                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=600" alt="Lingkungan">
+                    <div class="gallery-overlay-modern">
+                        <div class="overlay-content">
+                            <i class="fas fa-search-plus"></i>
+                            <h4>Peduli Lingkungan</h4>
+                            <p>Gerakan penanaman pohon</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo">
+                        <i class="fas fa-users"></i>
+                        <span>GSSI</span>
+                    </div>
+                    <p>Gerakan Siswa Siswi Indonesia - Bersama Membangun Generasi Emas Indonesia</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="tentang.html">Tentang</a></li>
+                        <li><a href="galeri.html">Galeri</a></li>
+                        <li><a href="kegiatan.html">Kegiatan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Kontak</h4>
+                    <p><i class="fas fa-envelope"></i> info@gssi.or.id</p>
+                    <p><i class="fas fa-phone"></i> +62 812-3456-7890</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Gerakan Siswa Siswi Indonesia (GSSI). All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
